@@ -1,0 +1,22 @@
+,odds_ratio,ci_low,ci_high,p_value
+"C(WAGE_label, Treatment(""15-19""))[T.20-24]",1.137,1.034,1.251,0.008
+"C(WAGE_label, Treatment(""15-19""))[T.25-29]",1.043,0.941,1.157,0.421
+"C(WAGE_label, Treatment(""15-19""))[T.30-34]",0.85,0.761,0.95,0.004
+"C(WAGE_label, Treatment(""15-19""))[T.35-39]",0.623,0.554,0.699,0.0
+"C(WAGE_label, Treatment(""15-19""))[T.40-44]",0.556,0.479,0.646,0.0
+"C(WAGE_label, Treatment(""15-19""))[T.45-49]",0.574,0.488,0.675,0.0
+"C(welevel_label, Treatment(""Pre-primary or none""))[T.Higher secondary+]",9.632,7.745,11.978,0.0
+"C(welevel_label, Treatment(""Pre-primary or none""))[T.Primary]",1.618,1.309,1.999,0.0
+"C(welevel_label, Treatment(""Pre-primary or none""))[T.Secondary]",3.243,2.637,3.987,0.0
+"C(windex5_label, Treatment(""Poorest""))[T.Fourth]",6.231,5.075,7.65,0.0
+"C(windex5_label, Treatment(""Poorest""))[T.Middle]",4.236,3.465,5.178,0.0
+"C(windex5_label, Treatment(""Poorest""))[T.Richest]",14.23,11.645,17.39,0.0
+"C(windex5_label, Treatment(""Poorest""))[T.Second]",1.645,1.315,2.057,0.0
+"C(HH6_label, Treatment(""RURAL""))[T.URBAN]",0.955,0.864,1.057,0.374
+"C(HH7_label, Treatment(""Dhaka""))[T.Barishal]",0.33,0.272,0.4,0.0
+"C(HH7_label, Treatment(""Dhaka""))[T.Chattogram]",1.009,0.893,1.139,0.891
+"C(HH7_label, Treatment(""Dhaka""))[T.Khulna]",0.348,0.301,0.401,0.0
+"C(HH7_label, Treatment(""Dhaka""))[T.Mymensingh]",0.396,0.321,0.488,0.0
+"C(HH7_label, Treatment(""Dhaka""))[T.Rajshahi]",0.513,0.437,0.602,0.0
+"C(HH7_label, Treatment(""Dhaka""))[T.Rangpur]",0.268,0.225,0.318,0.0
+"C(HH7_label, Treatment(""Dhaka""))[T.Sylhet]",0.331,0.274,0.4,0.0
